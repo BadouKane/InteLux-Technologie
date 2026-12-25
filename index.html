@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InteLux Technologie - Accueil</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Entête  -->
+  <header class="entete">
+    <div class="entreprise">
+      <h1>InteLux Technologie</h1>
+    </div>
+
+    <!-- Menu principal -->
+    <nav class="menu-principal">
+      <ul>
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="produit.html" class="nav-link">Produit</a></li>
+        <li><a href="entreprise.html" class="nav-link">Entreprise</a></li>
+        <li><a href="equipe.html" class="nav-link">Équipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenu -->
+  <main class="contenu">
+    <!-- Titre -->
+    <section class="titre">
+      <h2>InteLux Technologie</h2>
+    </section>
+
+    <!-- Trois colonnes: Slogan / Présentation / Secteur -->
+    <section class="trois-colonnes">
+      <article class="details-colonnes details-colonnes-blue">
+        <h3>Slogan</h3>
+        <p class="lead">Illuminer mieux, vivre mieux.</p>
+        <img src="images/ampoule_connectee.jpg" alt="ampoule connectée" class="images">
+      </article>
+
+      <article class="details-colonnes details-colonnes-white">
+        <h3>Présentation</h3>
+        <p>
+          <strong>InteLux Technologie</strong> conçoit des solutions d’éclairage intelligent et objets connectés.
+          <strong>InteLux Technologie</strong> offre un gamme de produis qui va des ampoules intelligentes aux systèmes d’éclairage automatisés pour maisons et entreprises,
+          visant le confort et l’efficacité énergétique.
+        </p>
+        <button id="openVideo" class="btn">Voir une démo</button>
+      </article>
+
+      <article class="details-colonnes details-colonnes-aqua">
+        <h3>Secteur</h3>
+        <p>Objets connectés et solutions d’éclairage intelligent</p>
+        <img src="images/eclairage.webp" alt="secteur" class="images">
+      </article>
+    </section>
+
+    <!-- Google Map -->
+    <section class="contact-map">
+      <div class="contour-map">
+        <h3>Nous localiser</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2635.2939870504233!2d2.2294886768329008!3d48.66162007130622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2sfr!4v1764159297983!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </div>
+  <!-- Contact -->
+      <aside class="banniere-contact">
+        <h3>Nous contacter</h3>
+        <p>Email: intelux@intelux.fr</p>
+        <p>Téléphone: 01 01 01 01</p>
+        <p id="clock">Heure actuelle : --:--:--</p>
+      </aside>
+    </section>
+
+   <!-- Bas de page avec année en cours-->
+    <footer class="bas-page">
+      <p><span id="annee"></span> InteLux Technologie — Tous droits réservés.</p>
+    </footer>
+  </main>
+
+
+  <!--  Fenetre modale pour la vidéo -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <h3>Vidéo de démonstration</h3>
+      <div class="video-wrapper">
+        <video controls src="videos/demo.mp4">Vidéo d'installation</video>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
